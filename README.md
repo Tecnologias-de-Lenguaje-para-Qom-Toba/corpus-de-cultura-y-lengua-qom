@@ -18,8 +18,8 @@
 
 | Resource / Recurso | Link / Enlace | What you will find / Qué contiene |
 |---|---|---|
-| **Zenodo Dataset Deposit / Depósito de datos en Zenodo** | [Zenodo Deposit](https://zenodo.org/records/ZENODO_RECORD_ID) | Audio archives (`corpus1_alta` & `corpus2_baja`), `mapping.jsonl`, `metadata.tsv`, and `speakers.tsv` (`CC BY-NC-SA 4.0`, access approval required). / Archivos de audio, mapeos audio-texto y metadatos (`CC BY-NC-SA 4.0`, requiere aprobación de acceso). |
-| **Data Statement & Datasheet** | [Data Statement & Datasheet](https://zenodo.org/records/ZENODO_RECORD_ID) | Detailed corpus documentation: speaker demographics, collection campaigns, recording setup, linguistic varieties, annotation protocol, and ethics/governance notes. / Documentación detallada del corpus: perfil de hablantes, campañas de recolección, variedades lingüísticas, protocolo de anotación y gobernanza. |
+| **Zenodo Dataset Deposit / Depósito de datos en Zenodo** | [Zenodo Deposit](https://zenodo.org/records/20764143) | Audio archives (`corpus1_alta` & `corpus2_baja`), `mapping.jsonl`, `metadata.tsv`, and `speakers.tsv` (`CC BY-NC-SA 4.0`, access approval required). / Archivos de audio, mapeos audio-texto y metadatos (`CC BY-NC-SA 4.0`, requiere aprobación de acceso). |
+| **Data Statement & Datasheet** | [Data Statement & Datasheet](https://zenodo.org/records/20764143) | Detailed corpus documentation: speaker demographics, collection campaigns, recording setup, linguistic varieties, annotation protocol, and ethics/governance notes. / Documentación detallada del corpus: perfil de hablantes, campañas de recolección, variedades lingüísticas, protocolo de anotación y gobernanza. |
 | **Builder Code / Código de construcción** | [This repository / Este repositorio](./) | Corpus assembly and verification scripts (`setup_from_zenodo.py`, `verify_mapping.py`, `export_to_16k.py`) and tests (`CC BY 4.0`). / Scripts de armado y verificación del corpus (`setup_from_zenodo.py`, `verify_mapping.py`, `export_to_16k.py`) y pruebas (`CC BY 4.0`). |
 
 > [!NOTE]
