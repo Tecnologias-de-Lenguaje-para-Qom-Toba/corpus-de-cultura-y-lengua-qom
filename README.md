@@ -1,4 +1,14 @@
+<div align="center">
+
 # Corpus de cultura y lengua qom
+
+![Release](https://img.shields.io/badge/release-v1-1f6feb)
+![Items](https://img.shields.io/badge/audio-228%20items%20%7C%2015.40%20h-2ea44f)
+![Language](https://img.shields.io/badge/ISO%20639--3-tob-6f42c1)
+![Data License](https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-d97706)
+![Code License](https://img.shields.io/badge/code-CC%20BY%204.0-0969da)
+
+</div>
 
 **EN:** This repository accompanies the release of **Corpus de cultura y lengua qom** (*Qom Culture and Language Corpus*), developed as part of a **Lacuna Fund** funded project. It provides the scripts needed to unpack, validate, and inspect the audio-text mappings from the Zenodo deposit.
 
@@ -12,6 +22,7 @@
 | **Data Statement & Datasheet** | [Data Statement & Datasheet](https://zenodo.org/records/ZENODO_RECORD_ID) | Detailed corpus documentation: speaker demographics, collection campaigns, recording setup, linguistic varieties, annotation protocol, and ethics/governance notes. / Documentación detallada del corpus: perfil de hablantes, campañas de recolección, variedades lingüísticas, protocolo de anotación y gobernanza. |
 | **Builder Code / Código de construcción** | [This repository / Este repositorio](./) | Corpus assembly and verification scripts (`setup_from_zenodo.py`, `verify_mapping.py`, `export_to_16k.py`) and tests (`CC BY 4.0`). / Scripts de armado y verificación del corpus (`setup_from_zenodo.py`, `verify_mapping.py`, `export_to_16k.py`) y pruebas (`CC BY 4.0`). |
 
+> [!NOTE]
 > **Scope (EN):** This is the **first raw release (v1)**, providing the **audio-text mapping** across all included transcribed recordings (with speaker, speech-type, and recording metadata). Future iterations are in progress and will provide adequate partitions, filtering, and preprocessing for further work such as automatic speech recognition. Meanwhile, downstream users may filter or partition recordings according to their research or educational goals.
 >
 > **Alcance (ES):** Esta es la **primera versión en bruto (v1)**, que presenta el **mapeo entre audio y texto** de las grabaciones transcritas incluidas en esta entrega (junto con metadatos de hablante, tipo de habla y grabación). Hay futuras iteraciones en curso que ofrecerán particiones, filtrado y preprocesamiento adecuados para trabajos posteriores, como el reconocimiento automático del habla. Mientras tanto, quienes utilicen el corpus pueden filtrar o particionar las grabaciones según sus objetivos de investigación o educativos.
@@ -31,7 +42,8 @@
 - **Qom varieties / variedades del qom:** Documented in metadata (`tacshec`, `no'olgaxanaq`, `l'añaxashec`, `dapigueml'ec`).
 - **Documentation / Documentación adjunta:** Accompanying **Data Statement / Datasheet** in the Zenodo deposit.
 
-### Gender & Age Overview / Distribución por Género y Edad
+<details>
+<summary><strong>Gender & Age Overview / Distribución por Género y Edad</strong></summary>
 
 Four speakers (`F-01`, `M-02`, `M-03`, `M-04`) contribute recordings to both subcorpora (`21` unique speakers total: `15 M`, `6 F`). *(Cuatro hablantes participan en ambos subcorpus; `21` hablantes únicos en total: `15 M`, `6 F`.)*
 
@@ -52,9 +64,10 @@ Four speakers (`F-01`, `M-02`, `M-03`, `M-04`) contribute recordings to both sub
 | `60-70` | 3 (`90`, `2.59 h`) | 2 (`2`, `0.23 h`) |
 | `80-90` | 1 (`7`, `0.44 h`) | - |
 
----
+</details>
 
-## Data Statement Summary / Resumen del Data Statement
+<details>
+<summary><strong>Data Statement Summary & Speaker Code Mapping / Resumen del Data Statement y Equivalencia de Códigos</strong></summary>
 
 - **Language / Lengua:** **Qom** (*qom l'aqtaqa*, **Guaycuruan / guaycurú** family; `ISO 639-3: tob`, `Glottocode: toba1269`), with Spanish translations (`es_Latn`) where provided.
 - **Geographic & Community Scope / Alcance Geográfico:** Speakers primarily from the **Gran Chaco** region (Chaco, Formosa, Salta) and urban Qom communities in **Buenos Aires** and **Santa Fe**.
@@ -66,9 +79,14 @@ Four speakers (`F-01`, `M-02`, `M-03`, `M-04`) contribute recordings to both sub
 - **EN:** The crosswalk between corpus anonymized speaker codes (`M-01..M-15`, `F-01..F-06`) and Data Statement identifiers (`RY`, `AM`, `FC`, ... in Corpus 1; `J. C. R.`, `N. C.`, ... in Corpus 2) is provided in [`speaker_id_mapping.tsv`](speaker_id_mapping.tsv) (and in the `data_statement_id` column of `speakers.tsv`).
 - **ES:** La equivalencia entre los códigos anonimizados del corpus (`M-01..M-15`, `F-01..F-06`) y los identificadores del Data Statement (`RY`, `AM`, `FC`, ... en el Corpus 1; `J. C. R.`, `N. C.`, ... en el Corpus 2) se encuentra en [`speaker_id_mapping.tsv`](speaker_id_mapping.tsv) (y en la columna `data_statement_id` de `speakers.tsv`).
 
+</details>
+
 ---
 
-## Quick Start (English)
+## Setup & Usage / Instalación y Uso
+
+<details open>
+<summary><strong>Quick Start (English)</strong></summary>
 
 1. **Download the v1 deposit files from Zenodo** (after access approval) into a local directory (e.g., `./zenodo_download/`).
 2. **Unpack the downloaded files:**
@@ -91,9 +109,10 @@ Four speakers (`F-01`, `M-02`, `M-03`, `M-04`) contribute recordings to both sub
    python -m unittest discover -s tests
    ```
 
----
+</details>
 
-## Guía Rápida (Español)
+<details>
+<summary><strong>Guía Rápida (Español)</strong></summary>
 
 1. **Descargar los archivos del depósito v1 desde Zenodo** (previa aprobación de acceso) en una carpeta local (por ejemplo, `./zenodo_download/`).
 2. **Descomprimir los archivos descargados:**
@@ -116,9 +135,10 @@ Four speakers (`F-01`, `M-02`, `M-03`, `M-04`) contribute recordings to both sub
    python -m unittest discover -s tests
    ```
 
----
+</details>
 
-## Metadata Schema / Esquema (`mapping.jsonl`)
+<details>
+<summary><strong>Metadata Schema / Esquema (<code>mapping.jsonl</code>)</strong></summary>
 
 Each line in `data/corpus1_alta/mapping.jsonl` and `data/corpus2_baja/mapping.jsonl` contains / Cada línea contiene:
 - `utterance_id`: anonymized clip or recording ID / identificador anonimizado (`M-01_02-01`, `C2_001_M-14`).
@@ -132,12 +152,15 @@ Each line in `data/corpus1_alta/mapping.jsonl` and `data/corpus2_baja/mapping.js
 - `speech_type`: `"spontaneous"`, `"conversational"`, or `"read"`.
 - `qom_text`, `es_text`: Qom transcription (`'` U+0027, `ỹ` U+1EF9) and Spanish translation (`null` when absent). / Transcripción en qom (`'` U+0027, `ỹ` U+1EF9) y traducción al español (`null` cuando no está disponible).
 
----
+</details>
 
-## Privacy & Anonymization / Privacidad y Anonimización
+<details>
+<summary><strong>Privacy & Anonymization / Privacidad y Anonimización</strong></summary>
 
 - **EN:** All filenames, ZIP archives, metadata tables (`metadata.tsv`, `speakers.tsv`), editorial notes, and repository docs use anonymized codes (`M-01..M-15`, `F-01..F-06`). Spoken third-party minor references were redacted to `[NOMBRE]`, while spoken self-introductions and cultural or historical references uttered on audio remain verbatim for faithful audio-text alignment.
 - **ES:** Todos los nombres de archivo, archivos ZIP, tablas de metadatos (`metadata.tsv`, `speakers.tsv`), notas editoriales y documentación emplean códigos anonimizados (`M-01..M-15`, `F-01..F-06`). Las referencias habladas a menores de edad se reemplazaron por `[NOMBRE]`, mientras que las autopresentaciones y referencias culturales o históricas del propio audio se conservan fieles a la grabación.
+
+</details>
 
 ---
 
