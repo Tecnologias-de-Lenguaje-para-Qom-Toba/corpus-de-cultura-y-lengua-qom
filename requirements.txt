@@ -1,0 +1,6 @@
+# No external Python packages are required to unpack, verify, and inspect the Zenodo release.
+# Python >= 3.10 standard library is sufficient for setup_from_zenodo.py and verify_mapping.py.
+#
+# Optional external tools:
+#   - ffmpeg (or macOS afconvert) for export_to_16k.py when converting raw/non-16k audio.
+#   - pytest>=7.0 (optional; `python -m unittest discover -s tests` works with stdlib alone).

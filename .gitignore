@@ -1,0 +1,19 @@
+# Downloaded Zenodo archives and unpacked dataset audio/metadata
+data/
+zenodo_download/
+
+# Audio and archive files
+*.wav
+*.flac
+*.mp3
+*.opus
+*.m4a
+*.mp4
+*.zip
+*.tar.gz
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
