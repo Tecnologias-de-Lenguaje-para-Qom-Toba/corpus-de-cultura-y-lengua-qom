@@ -37,8 +37,6 @@
 | **Corpus 2 (*baja calidad*)** | Community mobile field recordings across 4 Qom varieties (unsegmented audio, `16 kHz` mono PCM WAV; includes `3` `multi_speaker` recordings) / Grabaciones comunitarias en dispositivos móviles en 4 variedades del qom (audio sin segmentar en WAV PCM mono de `16 kHz`; incluye `3` grabaciones `multi_speaker`) | **70** | **11.04 h** (`11.036 h`) |
 | **Combined Total / Total** | 20 anonymized speakers (`M-01..M-15`, `F-01..F-02, F-04..F-06`) / 20 hablantes anonimizados | **165** | **14.68 h** (`14.683 h`) |
 
-- **Corpus 1 speech types / tipos de habla:** `spontaneous` / espontánea (`81`, `2.94 h`), `conversational` / conversacional (`14`, `0.71 h`).
-- **Corpus 2 speech types / tipos de habla:** `spontaneous` / espontánea (`64`, `10.27 h`), `conversational` / conversacional (`6`, `0.76 h`).
 - **Qom varieties / variedades del qom:** Documented in metadata (`tacshec`, `no'olgaxanaq`, `l'añaxashec`, `dapigueml'ec`).
 - **Documentation / Documentación adjunta:** Accompanying **Data Statement / Datasheet** in the Zenodo deposit.
 
@@ -98,7 +96,7 @@ Four speakers (`F-01`, `M-02`, `M-03`, `M-04`) contribute recordings to both sub
    ```bash
    python verify_mapping.py --root .
    ```
-   Checks that every `audio_path` resolves inside the unpacked `data/` folder, WAV headers are readable, `qom_text` is non-empty, speaker codes are anonymized (`M-XX` / `F-XX`), and reports exact item counts and hours per corpus, speech type, and speaker.
+   Checks that every `audio_path` resolves inside the unpacked `data/` folder, WAV headers are readable, `qom_text` is non-empty, speaker codes are anonymized (`M-XX` / `F-XX`), and reports exact item counts and hours per corpus and speaker.
 4. **(Optional) Resample Corpus 1 (`96 kHz`) audio to `16 kHz` / `16-bit` / mono PCM WAV:**
    ```bash
    python export_to_16k.py --input-dir data/corpus1_alta/audio --output-dir data/corpus1_alta/audio_16k
@@ -149,7 +147,6 @@ Each line in `data/corpus1_alta/mapping.jsonl` and `data/corpus2_baja/mapping.js
 - `audio_tier`, `sample_rate_hz`, `bit_depth`, `duration_sec`: audio packaging format (`"96k"` archival `96 kHz` `16/32-bit` mono PCM WAV in Corpus 1; `"16k"` uniform `16 kHz` `16-bit` mono PCM WAV in Corpus 2), sample rate in Hz, bit depth (Corpus 1), and verified duration in seconds. / formato de empaquetado de audio (`"96k"` WAV PCM mono de `96 kHz` y `16/32 bits` en Corpus 1; `"16k"` WAV PCM mono de `16 kHz` y `16 bits` en Corpus 2), frecuencia de muestreo en Hz, profundidad de bits (Corpus 1) y duración verificada en segundos.
 - `speaker_code`, `gender`: anonymized speaker code (`M-XX` / `F-XX`) and gender / código anonimizado y género.
 - `campaign` (Corpus 1) / `age_group`, `dialect_variety`, `origin`, `residence`, `needs_segmentation` (Corpus 2).
-- `speech_type`: `"spontaneous"`, `"conversational"`, or `"read"`.
 - `qom_text`, `es_text`: Qom transcription (`v0` Corpus 1 retains unnormalized raw CSV text; Corpus 2 uses `'` U+0027, `ỹ` U+1EF9) and Spanish translation (`null` when absent). / Transcripción en qom (en `v0`, el Corpus 1 conserva el texto CSV sin normalizar) y traducción al español (`null` cuando no está disponible).
 
 </details>

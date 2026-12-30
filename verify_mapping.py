@@ -6,7 +6,7 @@ Checks:
   3. Every `.wav` file has a readable PCM WAV header with > 0 frames.
   4. Every record has a non-empty Qom transcript (`qom_text`),
      unique `utterance_id`, and valid anonymized `speaker_code` (`M-XX` / `F-XX`).
-  5. Prints exact per-corpus, quality_tier, speech_type, and speaker_code hours.
+  5. Prints exact per-corpus, quality_tier, and speaker_code hours.
 """
 
 from __future__ import annotations
@@ -121,7 +121,6 @@ def verify_corpus(root: Path, corpus_name: str) -> dict:
 
     seen_ids: set[str] = set()
     by_tier: dict[str, list] = defaultdict(lambda: [0, 0.0])
-    by_speech_type: dict[str, list] = defaultdict(lambda: [0, 0.0])
     by_speaker: dict[str, list] = defaultdict(lambda: [0, 0.0])
     total_sec = 0.0
 
@@ -162,12 +161,9 @@ def verify_corpus(root: Path, corpus_name: str) -> dict:
             )
 
         tier = rec.get("quality_tier") or "unknown"
-        stype = rec.get("speech_type") or "unknown"
         total_sec += dur
         by_tier[tier][0] += 1
         by_tier[tier][1] += dur
-        by_speech_type[stype][0] += 1
-        by_speech_type[stype][1] += dur
         by_speaker[spk][0] += 1
         by_speaker[spk][1] += dur
 
@@ -177,7 +173,6 @@ def verify_corpus(root: Path, corpus_name: str) -> dict:
         "duration_sec": round(total_sec, 3),
         "duration_hours": total_sec / 3600.0,
         "by_tier": dict(sorted(by_tier.items())),
-        "by_speech_type": dict(sorted(by_speech_type.items())),
         "by_speaker": dict(sorted(by_speaker.items())),
         "errors": errors,
     }
@@ -226,9 +221,6 @@ def format_report(summary: dict) -> str:
         )
         lines.append("  By quality_tier:")
         for k, (n, sec) in c["by_tier"].items():
-            lines.append(f"    - {k:<20} {n:>4} items  {sec/3600:>7.4f} h ({sec/3600:.2f} h)")
-        lines.append("  By speech_type:")
-        for k, (n, sec) in c["by_speech_type"].items():
             lines.append(f"    - {k:<20} {n:>4} items  {sec/3600:>7.4f} h ({sec/3600:.2f} h)")
         lines.append("  By speaker_code:")
         for k, (n, sec) in c["by_speaker"].items():
