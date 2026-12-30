@@ -3,7 +3,7 @@
 # Corpus de cultura y lengua qom
 
 ![Release](https://img.shields.io/badge/release-v0-1f6feb)
-![Items](https://img.shields.io/badge/audio-172%20items%20%7C%2015.02%20h-2ea44f)
+![Files](https://img.shields.io/badge/audio-172%20files%20%7C%2015.02%20h-2ea44f)
 ![Language](https://img.shields.io/badge/ISO%20639--3-tob-6f42c1)
 ![Data License](https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-d97706)
 ![Code License](https://img.shields.io/badge/code-CC%20BY%204.0-0969da)
@@ -31,7 +31,7 @@
 
 ## Corpus Summary / Resumen del Corpus (v0)
 
-| Subcorpus | Description / Descripción | Items / Ítems | Duration / Duración |
+| Subcorpus | Description / Descripción | Files / Archivos | Duration / Duración |
 |---|---|---:|---:|
 | **Corpus 1 (*alta calidad*)** | Dedicated-equipment interviews mapped directly by exact filename to unnormalized CSV exports (`96 kHz` mono PCM WAV, `80` `16-bit`, `20` `32-bit`) / Entrevistas con equipo dedicado emparejadas por nombre exacto con las exportaciones CSV sin normalizar (WAV PCM mono de `96 kHz`, `80` de `16 bits` y `20` de `32 bits`) | **100** | **3.75 h** (`3.754 h`) |
 | **Corpus 2 (*baja calidad*)** | Community mobile field recordings across 4 Qom varieties (unsegmented audio, `16 kHz` mono PCM WAV; includes `3` `multi_speaker` recordings) / Grabaciones comunitarias en dispositivos móviles en 4 variedades del qom (audio sin segmentar en WAV PCM mono de `16 kHz`; incluye `3` grabaciones `multi_speaker`) | **72** | **11.26 h** (`11.261 h`) |
@@ -45,7 +45,7 @@
 
 Four speakers (`F-01`, `M-02`, `M-03`, `M-04`) contribute recordings to both subcorpora (`20` unique speakers total: `15 M`, `5 F`). *(Cuatro hablantes participan en ambos subcorpus; `20` hablantes únicos en total: `15 M`, `5 F`.)*
 
-| Subcorpus | Gender / Género | Speakers / Hablantes | Items / Ítems | Duration / Duración |
+| Subcorpus | Gender / Género | Speakers / Hablantes | Files / Archivos | Duration / Duración |
 |---|---|---:|---:|---:|
 | **Corpus 1 (*alta calidad*)** | Male (`M`) | 5 | 57 | 2.86 h |
 | **Corpus 1 (*alta calidad*)** | Female (`F`) | 2 | 43 | 0.90 h |
@@ -53,7 +53,7 @@ Four speakers (`F-01`, `M-02`, `M-03`, `M-04`) contribute recordings to both sub
 | **Corpus 2 (*baja calidad*)** | Female (`F`) | 4 | 17 | 1.10 h |
 | **Unique Total / Total único** | `15 M` / `5 F` | **20** | **172** | **15.02 h** |
 
-| Age Range / Rango etario | Corpus 1 (*Speakers, Items, Hours*) | Corpus 2 (*Speakers, Items, Hours*) |
+| Age Range / Rango etario | Corpus 1 (*Speakers, Files, Hours*) | Corpus 2 (*Speakers, Files, Hours*) |
 |---|---:|---:|
 | `20-30` | - | 3 (`8`, `0.87 h`) |
 | `30-40` | - | 4 (`28`, `4.11 h`) |
@@ -96,7 +96,7 @@ Four speakers (`F-01`, `M-02`, `M-03`, `M-04`) contribute recordings to both sub
    ```bash
    python verify_mapping.py --root .
    ```
-   Checks that every `audio_path` resolves inside the unpacked `data/` folder, WAV headers are readable, `qom_text` is non-empty, speaker codes are anonymized (`M-XX` / `F-XX`), and reports exact item counts and hours per corpus and speaker.
+   Checks that every `audio_path` resolves inside the unpacked `data/` folder, WAV headers are readable, `qom_text` is non-empty, speaker codes are anonymized (`M-XX` / `F-XX`), and reports exact file counts and hours per corpus and speaker.
 4. **(Optional) Resample Corpus 1 (`96 kHz`) audio to `16 kHz` / `16-bit` / mono PCM WAV:**
    ```bash
    python export_to_16k.py --input-dir data/corpus1_alta/audio --output-dir data/corpus1_alta/audio_16k
