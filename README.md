@@ -23,9 +23,9 @@
 | **Builder Code / Código de construcción** | [This repository / Este repositorio](./) | Corpus assembly and verification scripts (`setup_from_zenodo.py`, `verify_mapping.py`, `export_to_16k.py`) and tests (`CC BY 4.0`). / Scripts de armado y verificación del corpus (`setup_from_zenodo.py`, `verify_mapping.py`, `export_to_16k.py`) y pruebas (`CC BY 4.0`). |
 
 > [!NOTE]
-> **Scope (EN):** This is the **initial raw release (v0)**, matching Corpus 1 directly by exact filename against the unnormalized CSV transcription exports, alongside Corpus 2. A consolidated v1 iteration is maintained on the `v1` branch, and future iterations are in progress with refined partitions, filtering, and preprocessing for downstream work such as automatic speech recognition.
+> **Scope (EN):** This is the **initial release (v0)**, matching Corpus 1 directly by exact filename against the unnormalized CSV transcription exports, alongside Corpus 2. Future iterations are in progress with refined partitions, filtering, and preprocessing for downstream work such as automatic speech recognition.
 >
-> **Alcance (ES):** Esta es la **versión inicial en bruto (v0)**, que empareja el Corpus 1 de forma directa por nombre exacto de archivo con las exportaciones CSV de transcripción sin normalizar, junto con el Corpus 2. La versión consolidada `v1` se encuentra en la rama `v1`, y hay futuras iteraciones en curso con particiones, filtrado y preprocesamiento para trabajos posteriores como reconocimiento automático del habla.
+> **Alcance (ES):** Esta es la **versión inicial (v0)**, que empareja el Corpus 1 de forma directa por nombre exacto de archivo con las exportaciones CSV de transcripción sin normalizar, junto con el Corpus 2. Hay futuras iteraciones en curso con particiones, filtrado y preprocesamiento para trabajos posteriores como reconocimiento automático del habla.
 
 ---
 
