@@ -3,7 +3,7 @@
 # Corpus de cultura y lengua qom
 
 ![Release](https://img.shields.io/badge/release-v0-1f6feb)
-![Items](https://img.shields.io/badge/audio-167%20items%20%7C%2014.91%20h-2ea44f)
+![Items](https://img.shields.io/badge/audio-172%20items%20%7C%2015.02%20h-2ea44f)
 ![Language](https://img.shields.io/badge/ISO%20639--3-tob-6f42c1)
 ![Data License](https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-d97706)
 ![Code License](https://img.shields.io/badge/code-CC%20BY%204.0-0969da)
@@ -33,9 +33,9 @@
 
 | Subcorpus | Description / Descripción | Items / Ítems | Duration / Duración |
 |---|---|---:|---:|
-| **Corpus 1 (*alta calidad*)** | Dedicated-equipment interviews mapped directly by exact filename to unnormalized CSV exports (`96 kHz` mono PCM WAV, `75` `16-bit`, `20` `32-bit`) / Entrevistas con equipo dedicado emparejadas por nombre exacto con las exportaciones CSV sin normalizar (WAV PCM mono de `96 kHz`, `75` de `16 bits` y `20` de `32 bits`) | **95** | **3.65 h** (`3.647 h`) |
+| **Corpus 1 (*alta calidad*)** | Dedicated-equipment interviews mapped directly by exact filename to unnormalized CSV exports (`96 kHz` mono PCM WAV, `80` `16-bit`, `20` `32-bit`) / Entrevistas con equipo dedicado emparejadas por nombre exacto con las exportaciones CSV sin normalizar (WAV PCM mono de `96 kHz`, `80` de `16 bits` y `20` de `32 bits`) | **100** | **3.75 h** (`3.754 h`) |
 | **Corpus 2 (*baja calidad*)** | Community mobile field recordings across 4 Qom varieties (unsegmented audio, `16 kHz` mono PCM WAV; includes `3` `multi_speaker` recordings) / Grabaciones comunitarias en dispositivos móviles en 4 variedades del qom (audio sin segmentar en WAV PCM mono de `16 kHz`; incluye `3` grabaciones `multi_speaker`) | **72** | **11.26 h** (`11.261 h`) |
-| **Combined Total / Total** | 20 anonymized speakers (`M-01..M-15`, `F-01..F-02, F-04..F-06`) / 20 hablantes anonimizados | **167** | **14.91 h** (`14.908 h`) |
+| **Combined Total / Total** | 20 anonymized speakers (`M-01..M-15`, `F-01..F-02, F-04..F-06`) / 20 hablantes anonimizados | **172** | **15.02 h** (`15.015 h`) |
 
 - **Qom varieties / variedades del qom:** Documented in metadata (`tacshec`, `no'olgaxanaq`, `l'añaxashec`, `dapigueml'ec`).
 - **Documentation / Documentación adjunta:** Accompanying **Data Statement / Datasheet** in the Zenodo deposit.
@@ -47,18 +47,18 @@ Four speakers (`F-01`, `M-02`, `M-03`, `M-04`) contribute recordings to both sub
 
 | Subcorpus | Gender / Género | Speakers / Hablantes | Items / Ítems | Duration / Duración |
 |---|---|---:|---:|---:|
-| **Corpus 1 (*alta calidad*)** | Male (`M`) | 5 | 55 | 2.83 h |
-| **Corpus 1 (*alta calidad*)** | Female (`F`) | 2 | 40 | 0.82 h |
+| **Corpus 1 (*alta calidad*)** | Male (`M`) | 5 | 57 | 2.86 h |
+| **Corpus 1 (*alta calidad*)** | Female (`F`) | 2 | 43 | 0.90 h |
 | **Corpus 2 (*baja calidad*)** | Male (`M`) | 13 | 55 | 10.17 h |
 | **Corpus 2 (*baja calidad*)** | Female (`F`) | 4 | 17 | 1.10 h |
-| **Unique Total / Total único** | `15 M` / `5 F` | **20** | **167** | **14.91 h** |
+| **Unique Total / Total único** | `15 M` / `5 F` | **20** | **172** | **15.02 h** |
 
 | Age Range / Rango etario | Corpus 1 (*Speakers, Items, Hours*) | Corpus 2 (*Speakers, Items, Hours*) |
 |---|---:|---:|
 | `20-30` | - | 3 (`8`, `0.87 h`) |
 | `30-40` | - | 4 (`28`, `4.11 h`) |
 | `40-50` | - | 3 (`11`, `0.65 h`) |
-| `50-60` | 4 (`58`, `1.24 h`) | 5 (`23`, `5.39 h`) |
+| `50-60` | 4 (`63`, `1.35 h`) | 5 (`23`, `5.39 h`) |
 | `60-70` | 2 (`31`, `1.97 h`) | 2 (`2`, `0.23 h`) |
 | `80-90` | 1 (`6`, `0.44 h`) | - |
 
