@@ -2,8 +2,8 @@
 
 # Corpus de cultura y lengua qom
 
-![Release](https://img.shields.io/badge/release-v1-1f6feb)
-![Items](https://img.shields.io/badge/audio-228%20items%20%7C%2015.40%20h-2ea44f)
+![Release](https://img.shields.io/badge/release-v0-1f6feb)
+![Items](https://img.shields.io/badge/audio-165%20items%20%7C%2014.68%20h-2ea44f)
 ![Language](https://img.shields.io/badge/ISO%20639--3-tob-6f42c1)
 ![Data License](https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-d97706)
 ![Code License](https://img.shields.io/badge/code-CC%20BY%204.0-0969da)
@@ -23,21 +23,21 @@
 | **Builder Code / Código de construcción** | [This repository / Este repositorio](./) | Corpus assembly and verification scripts (`setup_from_zenodo.py`, `verify_mapping.py`, `export_to_16k.py`) and tests (`CC BY 4.0`). / Scripts de armado y verificación del corpus (`setup_from_zenodo.py`, `verify_mapping.py`, `export_to_16k.py`) y pruebas (`CC BY 4.0`). |
 
 > [!NOTE]
-> **Scope (EN):** This is the **first raw release (v1)**, providing the **audio-text mapping** across all included transcribed recordings (with speaker, speech-type, and recording metadata). Future iterations are in progress and will provide adequate partitions, filtering, and preprocessing for further work such as automatic speech recognition. Meanwhile, downstream users may filter or partition recordings according to their research or educational goals.
+> **Scope (EN):** This is the **initial raw release (v0)**, matching Corpus 1 directly by exact filename against the unnormalized CSV transcription exports, alongside Corpus 2. A consolidated v1 iteration is maintained on the `v1` branch, and future iterations are in progress with refined partitions, filtering, and preprocessing for downstream work such as automatic speech recognition.
 >
-> **Alcance (ES):** Esta es la **primera versión en bruto (v1)**, que presenta el **mapeo entre audio y texto** de las grabaciones transcritas incluidas en esta entrega (junto con metadatos de hablante, tipo de habla y grabación). Hay futuras iteraciones en curso que ofrecerán particiones, filtrado y preprocesamiento adecuados para trabajos posteriores, como el reconocimiento automático del habla. Mientras tanto, quienes utilicen el corpus pueden filtrar o particionar las grabaciones según sus objetivos de investigación o educativos.
+> **Alcance (ES):** Esta es la **versión inicial en bruto (v0)**, que empareja el Corpus 1 de forma directa por nombre exacto de archivo con las exportaciones CSV de transcripción sin normalizar, junto con el Corpus 2. La versión consolidada `v1` se encuentra en la rama `v1`, y hay futuras iteraciones en curso con particiones, filtrado y preprocesamiento para trabajos posteriores como reconocimiento automático del habla.
 
 ---
 
-## Corpus Summary / Resumen del Corpus (v1)
+## Corpus Summary / Resumen del Corpus (v0)
 
 | Subcorpus | Description / Descripción | Items / Ítems | Duration / Duración |
 |---|---|---:|---:|
-| **Corpus 1 (*alta calidad*)** | Dedicated-equipment interviews & readings across multiple sessions (`96 kHz` mono PCM WAV, `16/32-bit`) / Entrevistas y lecturas con equipo dedicado (WAV PCM mono de `96 kHz`, `16/32 bits`) | **158** | **4.36 h** (`4.361 h`) |
+| **Corpus 1 (*alta calidad*)** | Dedicated-equipment interviews mapped directly by exact filename to unnormalized CSV exports (`96 kHz` mono PCM WAV, `75` `16-bit`, `20` `32-bit`) / Entrevistas con equipo dedicado emparejadas por nombre exacto con las exportaciones CSV sin normalizar (WAV PCM mono de `96 kHz`, `75` de `16 bits` y `20` de `32 bits`) | **95** | **3.65 h** (`3.647 h`) |
 | **Corpus 2 (*baja calidad*)** | Community mobile field recordings across 4 Qom varieties (unsegmented audio, `16 kHz` mono PCM WAV; includes `3` `multi_speaker` recordings) / Grabaciones comunitarias en dispositivos móviles en 4 variedades del qom (audio sin segmentar en WAV PCM mono de `16 kHz`; incluye `3` grabaciones `multi_speaker`) | **70** | **11.04 h** (`11.036 h`) |
-| **Combined Total / Total** | 21 anonymized speakers (`M-01..M-15`, `F-01..F-06`) / 21 hablantes anonimizados | **228** | **15.40 h** (`15.397 h`) |
+| **Combined Total / Total** | 20 anonymized speakers (`M-01..M-15`, `F-01..F-02, F-04..F-06`) / 20 hablantes anonimizados | **165** | **14.68 h** (`14.683 h`) |
 
-- **Corpus 1 speech types / tipos de habla:** `spontaneous` / espontánea (`99`, `3.14 h`), `conversational` / conversacional (`35`, `0.67 h`), `read` / lectura (`24`, `0.56 h`).
+- **Corpus 1 speech types / tipos de habla:** `spontaneous` / espontánea (`81`, `2.94 h`), `conversational` / conversacional (`14`, `0.71 h`).
 - **Corpus 2 speech types / tipos de habla:** `spontaneous` / espontánea (`64`, `10.27 h`), `conversational` / conversacional (`6`, `0.76 h`).
 - **Qom varieties / variedades del qom:** Documented in metadata (`tacshec`, `no'olgaxanaq`, `l'añaxashec`, `dapigueml'ec`).
 - **Documentation / Documentación adjunta:** Accompanying **Data Statement / Datasheet** in the Zenodo deposit.
@@ -45,24 +45,24 @@
 <details>
 <summary><strong>Gender & Age Overview / Distribución por Género y Edad</strong></summary>
 
-Four speakers (`F-01`, `M-02`, `M-03`, `M-04`) contribute recordings to both subcorpora (`21` unique speakers total: `15 M`, `6 F`). *(Cuatro hablantes participan en ambos subcorpus; `21` hablantes únicos en total: `15 M`, `6 F`.)*
+Four speakers (`F-01`, `M-02`, `M-03`, `M-04`) contribute recordings to both subcorpora (`20` unique speakers total: `15 M`, `5 F`). *(Cuatro hablantes participan en ambos subcorpus; `20` hablantes únicos en total: `15 M`, `5 F`.)*
 
 | Subcorpus | Gender / Género | Speakers / Hablantes | Items / Ítems | Duration / Duración |
 |---|---|---:|---:|---:|
-| **Corpus 1 (*alta calidad*)** | Male (`M`) | 5 | 89 | 3.44 h |
-| **Corpus 1 (*alta calidad*)** | Female (`F`) | 3 | 69 | 0.92 h |
+| **Corpus 1 (*alta calidad*)** | Male (`M`) | 5 | 55 | 2.83 h |
+| **Corpus 1 (*alta calidad*)** | Female (`F`) | 2 | 40 | 0.82 h |
 | **Corpus 2 (*baja calidad*)** | Male (`M`) | 13 | 54 | 9.98 h |
 | **Corpus 2 (*baja calidad*)** | Female (`F`) | 4 | 16 | 1.06 h |
-| **Unique Total / Total único** | `15 M` / `6 F` | **21** | **228** | **15.40 h** |
+| **Unique Total / Total único** | `15 M` / `5 F` | **20** | **165** | **14.68 h** |
 
 | Age Range / Rango etario | Corpus 1 (*Speakers, Items, Hours*) | Corpus 2 (*Speakers, Items, Hours*) |
 |---|---:|---:|
 | `20-30` | - | 3 (`8`, `0.87 h`) |
 | `30-40` | - | 4 (`27`, `4.07 h`) |
 | `40-50` | - | 3 (`11`, `0.65 h`) |
-| `50-60` | 4 (`61`, `1.33 h`) | 5 (`22`, `5.21 h`) |
-| `60-70` | 3 (`90`, `2.59 h`) | 2 (`2`, `0.23 h`) |
-| `80-90` | 1 (`7`, `0.44 h`) | - |
+| `50-60` | 4 (`58`, `1.24 h`) | 5 (`22`, `5.21 h`) |
+| `60-70` | 2 (`31`, `1.97 h`) | 2 (`2`, `0.23 h`) |
+| `80-90` | 1 (`6`, `0.44 h`) | - |
 
 </details>
 
@@ -71,7 +71,7 @@ Four speakers (`F-01`, `M-02`, `M-03`, `M-04`) contribute recordings to both sub
 
 - **Language / Lengua:** **Qom** (*qom l'aqtaqa*, **Guaycuruan / guaycurú** family; `ISO 639-3: tob`, `Glottocode: toba1269`), with Spanish translations (`es_Latn`) where provided.
 - **Geographic & Community Scope / Alcance Geográfico:** Speakers primarily from the **Gran Chaco** region (Chaco, Formosa, Salta) and urban Qom communities in **Buenos Aires** and **Santa Fe**.
-- **Varieties & Orthographies / Variedades y Ortografías:** Represents four dialectal varieties (`dapigueml'ec`, `no'olgaxanaq`, `l'añaxashec`, `tacshec`) along a geographic continuum and preserves coexisting writing conventions across communities with normalized punctuation and characters (`'` U+0027, `ỹ` U+1EF9).
+- **Varieties & Orthographies / Variedades y Ortografías:** Represents four dialectal varieties (`dapigueml'ec`, `no'olgaxanaq`, `l'añaxashec`, `tacshec`) along a geographic continuum and preserves coexisting writing conventions across communities. In `v0`, Corpus 1 transcriptions retain the original unnormalized CSV orthography as exported.
 - **Note / Nota:** For full linguistic background, demographic tables, and exact collection details, refer to the accompanying **Data Statement**.
 
 ### Speaker Code Mapping / Equivalencia de Códigos de Hablantes
@@ -88,7 +88,7 @@ Four speakers (`F-01`, `M-02`, `M-03`, `M-04`) contribute recordings to both sub
 <details open>
 <summary><strong>Quick Start (English)</strong></summary>
 
-1. **Download the v1 deposit files from Zenodo** (after access approval) into a local directory (e.g., `./zenodo_download/`).
+1. **Download the v0 deposit files from Zenodo** (after access approval) into a local directory (e.g., `./zenodo_download/`).
 2. **Unpack the downloaded files:**
    ```bash
    python setup_from_zenodo.py --download-dir ./zenodo_download --output-dir .
@@ -114,7 +114,7 @@ Four speakers (`F-01`, `M-02`, `M-03`, `M-04`) contribute recordings to both sub
 <details>
 <summary><strong>Guía Rápida (Español)</strong></summary>
 
-1. **Descargar los archivos del depósito v1 desde Zenodo** (previa aprobación de acceso) en una carpeta local (por ejemplo, `./zenodo_download/`).
+1. **Descargar los archivos del depósito v0 desde Zenodo** (previa aprobación de acceso) en una carpeta local (por ejemplo, `./zenodo_download/`).
 2. **Descomprimir los archivos descargados:**
    ```bash
    python setup_from_zenodo.py --download-dir ./zenodo_download --output-dir .
@@ -150,7 +150,7 @@ Each line in `data/corpus1_alta/mapping.jsonl` and `data/corpus2_baja/mapping.js
 - `speaker_code`, `gender`: anonymized speaker code (`M-XX` / `F-XX`) and gender / código anonimizado y género.
 - `campaign` (Corpus 1) / `age_group`, `dialect_variety`, `origin`, `residence`, `needs_segmentation` (Corpus 2).
 - `speech_type`: `"spontaneous"`, `"conversational"`, or `"read"`.
-- `qom_text`, `es_text`: Qom transcription (`'` U+0027, `ỹ` U+1EF9) and Spanish translation (`null` when absent). / Transcripción en qom (`'` U+0027, `ỹ` U+1EF9) y traducción al español (`null` cuando no está disponible).
+- `qom_text`, `es_text`: Qom transcription (`v0` Corpus 1 retains unnormalized raw CSV text; Corpus 2 uses `'` U+0027, `ỹ` U+1EF9) and Spanish translation (`null` when absent). / Transcripción en qom (en `v0`, el Corpus 1 conserva el texto CSV sin normalizar) y traducción al español (`null` cuando no está disponible).
 
 </details>
 
