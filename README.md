@@ -28,8 +28,8 @@
 
 | Subcorpus | Description / Descripción | Files / Archivos | Duration / Duración |
 |---|---|---:|---:|
-| **Corpus 1 (*alta calidad*)** | Dedicated-equipment interviews mapped directly by exact filename to unnormalized CSV exports (`96 kHz` mono PCM WAV, `80` `16-bit`, `20` `32-bit`) / Entrevistas con equipo dedicado emparejadas por nombre exacto con las exportaciones CSV sin normalizar (WAV PCM mono de `96 kHz`, `80` de `16 bits` y `20` de `32 bits`) | **100** | **3.75 h** (`3.754 h`) |
-| **Corpus 2 (*baja calidad*)** | Community mobile field recordings across 4 Qom varieties (unsegmented audio, `16 kHz` mono PCM WAV; includes `3` `multi_speaker` recordings) / Grabaciones comunitarias en dispositivos móviles en 4 variedades del qom (audio sin segmentar en WAV PCM mono de `16 kHz`; incluye `3` grabaciones `multi_speaker`) | **72** | **11.26 h** (`11.261 h`) |
+| **Corpus 1 (*alta calidad*)** | High-quality recordings in controlled conditions (`96 kHz` mono PCM WAV, `80` `16-bit`, `20` `32-bit`) / Grabaciones de alta calidad en condiciones controladas (WAV PCM mono de `96 kHz`, `80` de `16 bits` y `20` de `32 bits`) | **100** | **3.75 h** (`3.754 h`) |
+| **Corpus 2 (*baja calidad*)** | Community mobile field recordings across 4 Qom varieties (unsegmented audio, `16 kHz` mono PCM WAV) / Grabaciones comunitarias en dispositivos móviles en 4 variedades del qom (audio sin segmentar en WAV PCM mono de `16 kHz`) | **72** | **11.26 h** (`11.261 h`) |
 | **Combined Total / Total** | 20 anonymized speakers (`M-01..M-15`, `F-01..F-02, F-04..F-06`) / 20 hablantes anonimizados | **172** | **15.02 h** (`15.015 h`) |
 
 - **Qom varieties / variedades del qom:** Documented in metadata (`tacshec`, `no'olgaxanaq`, `l'añaxashec`, `dapigueml'ec`).
@@ -64,7 +64,7 @@ Four speakers (`F-01`, `M-02`, `M-03`, `M-04`) contribute recordings to both sub
 
 - **Language / Lengua:** **Qom** (*qom l'aqtaqa*, **Guaycuruan / guaycurú** family; `ISO 639-3: tob`, `Glottocode: toba1269`), with Spanish translations (`es_Latn`) where provided.
 - **Geographic & Community Scope / Alcance Geográfico:** Speakers primarily from the **Gran Chaco** region (Chaco, Formosa, Salta) and urban Qom communities in **Buenos Aires** and **Santa Fe**.
-- **Varieties & Orthographies / Variedades y Ortografías:** Represents four dialectal varieties (`dapigueml'ec`, `no'olgaxanaq`, `l'añaxashec`, `tacshec`) along a geographic continuum and preserves coexisting writing conventions across communities. In `v0`, Corpus 1 transcriptions retain the original unnormalized CSV orthography as exported.
+- **Varieties & Orthographies / Variedades y Ortografías:** Represents four dialectal varieties (`dapigueml'ec`, `no'olgaxanaq`, `l'añaxashec`, `tacshec`) along a geographic continuum and preserves coexisting writing conventions across communities. In `v0`, Corpus 1 transcriptions preserve the original orthography as transcribed.
 - **Note / Nota:** For full linguistic background, demographic tables, and exact collection details, refer to the accompanying **Data Statement**.
 
 ### Speaker Code Mapping / Equivalencia de Códigos de Hablantes
@@ -142,7 +142,7 @@ Each line in `data/corpus1_alta/mapping.jsonl` and `data/corpus2_baja/mapping.js
 - `audio_tier`, `sample_rate_hz`, `bit_depth`, `duration_sec`: audio packaging format (`"96k"` archival `96 kHz` `16/32-bit` mono PCM WAV in Corpus 1; `"16k"` uniform `16 kHz` `16-bit` mono PCM WAV in Corpus 2), sample rate in Hz, bit depth (Corpus 1), and verified duration in seconds. / formato de empaquetado de audio (`"96k"` WAV PCM mono de `96 kHz` y `16/32 bits` en Corpus 1; `"16k"` WAV PCM mono de `16 kHz` y `16 bits` en Corpus 2), frecuencia de muestreo en Hz, profundidad de bits (Corpus 1) y duración verificada en segundos.
 - `speaker_code`, `gender`: anonymized speaker code (`M-XX` / `F-XX`) and gender / código anonimizado y género.
 - `campaign` (Corpus 1) / `age_group`, `dialect_variety`, `origin`, `residence`, `needs_segmentation` (Corpus 2).
-- `qom_text`, `es_text`: Qom transcription (`v0` Corpus 1 retains unnormalized raw CSV text; Corpus 2 uses `'` U+0027, `ỹ` U+1EF9) and Spanish translation (`null` when absent). / Transcripción en qom (en `v0`, el Corpus 1 conserva el texto CSV sin normalizar) y traducción al español (`null` cuando no está disponible).
+- `qom_text`, `es_text`: Qom transcription (`v0` Corpus 1 preserves original unnormalized text; Corpus 2 uses `'` U+0027, `ỹ` U+1EF9) and Spanish translation (`null` when absent). / Transcripción en qom (en `v0`, el Corpus 1 conserva el texto original sin normalizar) y traducción al español (`null` cuando no está disponible).
 
 </details>
 
