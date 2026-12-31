@@ -37,7 +37,6 @@
 | **Corpus 2 (*baja calidad*)** | Community mobile field recordings across 4 Qom varieties (unsegmented audio, `16 kHz` mono PCM WAV; includes `3` `multi_speaker` recordings) / Grabaciones comunitarias en dispositivos móviles en 4 variedades del qom (audio sin segmentar en WAV PCM mono de `16 kHz`; incluye `3` grabaciones `multi_speaker`) | **72** | **11.26 h** (`11.261 h`) |
 | **Combined Total / Total** | 20 anonymized speakers (`M-01..M-15`, `F-01..F-02, F-04..F-06`) / 20 hablantes anonimizados | **172** | **15.02 h** (`15.015 h`) |
 
-- **Speech modality / Modalidad de habla (v0):** **172** spoken speech files (**15.02 h**: **100** files / **3.75 h** in Corpus 1, **72** files / **11.26 h** in Corpus 2); **0** read speech files (**0.00 h**). *(**172** archivos de habla oral/espontánea (**15,02 h**); **0** archivos de lectura (**0,00 h**).)*
 - **Qom varieties / variedades del qom:** Documented in metadata (`tacshec`, `no'olgaxanaq`, `l'añaxashec`, `dapigueml'ec`).
 - **Documentation / Documentación adjunta:** Accompanying **Data Statement / Datasheet** in the Zenodo deposit.
 
