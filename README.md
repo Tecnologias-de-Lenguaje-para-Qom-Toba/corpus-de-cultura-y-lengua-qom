@@ -22,11 +22,6 @@
 | **Data Statement & Datasheet** | [Data Statement & Datasheet](https://zenodo.org/records/20764143) | Detailed corpus documentation: speaker demographics, collection campaigns, recording setup, linguistic varieties, annotation protocol, and ethics/governance notes. / Documentación detallada del corpus: perfil de hablantes, campañas de recolección, variedades lingüísticas, protocolo de anotación y gobernanza. |
 | **Builder Code / Código de construcción** | [This repository / Este repositorio](./) | Corpus assembly and verification scripts (`setup_from_zenodo.py`, `verify_mapping.py`, `export_to_16k.py`) and tests (`CC BY 4.0`). / Scripts de armado y verificación del corpus (`setup_from_zenodo.py`, `verify_mapping.py`, `export_to_16k.py`) y pruebas (`CC BY 4.0`). |
 
-> [!NOTE]
-> **Scope (EN):** This is the **initial release (v0)**, matching Corpus 1 directly by exact filename against the unnormalized CSV transcription exports, alongside Corpus 2. Future iterations are in progress with refined partitions, filtering, and preprocessing for downstream work such as automatic speech recognition.
->
-> **Alcance (ES):** Esta es la **versión inicial (v0)**, que empareja el Corpus 1 de forma directa por nombre exacto de archivo con las exportaciones CSV de transcripción sin normalizar, junto con el Corpus 2. Hay futuras iteraciones en curso con particiones, filtrado y preprocesamiento para trabajos posteriores como reconocimiento automático del habla.
-
 ---
 
 ## Corpus Summary / Resumen del Corpus (v0)
