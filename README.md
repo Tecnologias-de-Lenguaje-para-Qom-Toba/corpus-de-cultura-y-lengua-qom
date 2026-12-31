@@ -5,7 +5,7 @@
 ![Release](https://img.shields.io/badge/release-v0-1f6feb)
 ![Files](https://img.shields.io/badge/audio-172%20files%20%7C%2015.02%20h-2ea44f)
 ![Language](https://img.shields.io/badge/ISO%20639--3-tob-6f42c1)
-![Data License](https://img.shields.io/badge/data-CC%20BY--NC--SA%204.0-d97706)
+![Data License](https://img.shields.io/badge/data-CC%20BY--SA%204.0-d97706)
 ![Code License](https://img.shields.io/badge/code-CC%20BY%204.0-0969da)
 
 </div>
@@ -18,7 +18,7 @@
 
 | Resource / Recurso | Link / Enlace | What you will find / Qué contiene |
 |---|---|---|
-| **Zenodo Dataset Deposit / Depósito de datos en Zenodo** | [Zenodo Deposit](https://zenodo.org/records/20764143) | Audio archives (`corpus1_alta` & `corpus2_baja`), `mapping.jsonl`, `metadata.tsv`, and `speakers.tsv` (`CC BY-NC-SA 4.0`, access approval required). / Archivos de audio, mapeos audio-texto y metadatos (`CC BY-NC-SA 4.0`, requiere aprobación de acceso). |
+| **Zenodo Dataset Deposit / Depósito de datos en Zenodo** | [Zenodo Deposit](https://zenodo.org/records/20764143) | Audio archives (`corpus1_alta` & `corpus2_baja`), `mapping.jsonl`, `metadata.tsv`, and `speakers.tsv` (`CC BY-SA 4.0`, access approval required). / Archivos de audio, mapeos audio-texto y metadatos (`CC BY-SA 4.0`, requiere aprobación de acceso). |
 | **Data Statement & Datasheet** | [Data Statement & Datasheet](https://zenodo.org/records/20764143) | Detailed corpus documentation: speaker demographics, collection campaigns, recording setup, linguistic varieties, annotation protocol, and ethics/governance notes. / Documentación detallada del corpus: perfil de hablantes, campañas de recolección, variedades lingüísticas, protocolo de anotación y gobernanza. |
 | **Builder Code / Código de construcción** | [This repository / Este repositorio](./) | Corpus assembly and verification scripts (`setup_from_zenodo.py`, `verify_mapping.py`, `export_to_16k.py`) and tests (`CC BY 4.0`). / Scripts de armado y verificación del corpus (`setup_from_zenodo.py`, `verify_mapping.py`, `export_to_16k.py`) y pruebas (`CC BY 4.0`). |
 
@@ -161,8 +161,8 @@ Each line in `data/corpus1_alta/mapping.jsonl` and `data/corpus2_baja/mapping.js
 - **Code & Builder Scripts (this repository) / Código y scripts de construcción:**
   [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE) (`https://creativecommons.org/licenses/by/4.0/`).
 - **Dataset Files (Zenodo deposit: audio, transcriptions, translations, metadata, Data Statement / Datasheet) / Datos del depósito en Zenodo:**
-  **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/)** with **access approval required upon request**.
-  *(Licencia **CC BY-NC-SA 4.0** con **solicitud de aprobación de acceso requerida**.)*
+  **[Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)** with **access approval required upon request**.
+  *(Licencia **CC BY-SA 4.0** con **solicitud de aprobación de acceso requerida**.)*
 
 ---
 
